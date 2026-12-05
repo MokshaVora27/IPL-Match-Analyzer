@@ -1,0 +1,84 @@
+IPL MATCH ANALYZER SUMMARY
+===================================
+
+TEAM PERFORMANCE
+                       Team  Played  Won  Win Percentage
+             Gujarat Titans      45   28           62.22
+        Chennai Super Kings     238  138           57.98
+             Mumbai Indians     261  144           55.17
+       Lucknow Super Giants      44   24           54.55
+      Kolkata Knight Riders     251  131           52.19
+           Rajasthan Royals     221  112           50.68
+    Rising Pune Supergiants      30   15           50.00
+        Sunrisers Hyderabad     182   88           48.35
+Royal Challengers Bangalore     255  123           48.24
+             Delhi Capitals     252  115           45.63
+               Punjab Kings     246  112           45.53
+              Gujarat Lions      30   13           43.33
+       Kochi Tuskers Kerala      14    6           42.86
+            Deccan Chargers      75   29           38.67
+              Pune Warriors      46   12           26.09
+
+TOSS ANALYSIS
+Total decided matches: 1095
+Toss winner also won: 554
+Toss winner lost: 541
+Toss winner win percentage: 50.59
+
+VENUE ANALYSIS
+result                                                                 Batting First Wins  Fielding First Wins
+venue                                                                                                         
+Wankhede Stadium                                                                       53                   64
+MA Chidambaram Stadium, Chepauk                                                        47                   36
+Arun Jaitley Stadium                                                                   44                   44
+M Chinnaswamy Stadium                                                                  41                   49
+Eden Gardens                                                                           40                   53
+Rajiv Gandhi International Stadium, Uppal                                              35                   41
+Dubai International Cricket Stadium                                                    21                   22
+Sawai Mansingh Stadium                                                                 20                   37
+Dr DY Patil Sports Academy, Mumbai                                                     17                   20
+Punjab Cricket Association Stadium, Mohali                                             15                   20
+Narendra Modi Stadium, Ahmedabad                                                       15                   20
+Punjab Cricket Association IS Bindra Stadium, Mohali                                   12                   14
+Sheikh Zayed Stadium                                                                   11                   16
+Subrata Roy Sahara Stadium                                                             10                    6
+Maharashtra Cricket Association Stadium, Pune                                          10                    3
+Sharjah Cricket Stadium                                                                10                   18
+Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam                      9                    6
+Kingsmead                                                                               9                    6
+Himachal Pradesh Cricket Association Stadium, Dharamsala                                8                    5
+Brabourne Stadium, Mumbai                                                               8                    9
+Maharashtra Cricket Association Stadium                                                 8                   14
+Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow                   7                    6
+Brabourne Stadium                                                                       6                    4
+SuperSport Park                                                                         4                    8
+Barabati Stadium                                                                        4                    3
+Newlands                                                                                4                    2
+Zayed Cricket Stadium, Abu Dhabi                                                        3                    5
+Saurashtra Cricket Association Stadium                                                  3                    6
+New Wanderers Stadium                                                                   3                    5
+Nehru Stadium                                                                           3                    2
+St George's Park                                                                        3                    4
+Barsapara Cricket Stadium, Guwahati                                                     2                    1
+Buffalo Park                                                                            2                    1
+Vidarbha Cricket Association Stadium, Jamtha                                            2                    1
+Shaheed Veer Narayan Singh International Stadium                                        2                    4
+Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur                      2                    3
+JSCA International Stadium Complex                                                      2                    5
+De Beers Diamond Oval                                                                   1                    2
+Holkar Cricket Stadium                                                                  1                    8
+OUTsurance Oval                                                                         1                    1
+Green Park                                                                              0                    4
+
+TOP 10 PLAYERS OF THE MATCH
+player_of_match
+AB de Villiers    25
+CH Gayle          22
+RG Sharma         19
+DA Warner         18
+V Kohli           18
+MS Dhoni          17
+SR Watson         16
+YK Pathan         16
+RA Jadeja         16
+AD Russell        15
