@@ -1,4 +1,4 @@
-# IPL Match Analyzer 🏏
+# IPL Match Analyzer 
 
 A Python project that analyzes IPL match data to understand team performance, toss results, venue statistics, and player achievements.
 
